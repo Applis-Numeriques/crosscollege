@@ -1,0 +1,45 @@
+CROSS-COLLÈGE — version installable (ordinateur, Android, iPhone)
+© 2026 Clément HENRY. Tous droits réservés.
+
+CONTENU DU DOSSIER
+  index.html              l'application
+  manifest.webmanifest    nom, couleurs et icônes de l'application
+  sw.js                   fonctionnement hors connexion
+  icons/                  icônes (écran d'accueil, onglet du navigateur)
+  Guide-Cross-College.pdf guide d'utilisation
+  LISEZ-MOI.txt           ce fichier (inutile de le mettre en ligne)
+
+1. METTRE L'APPLI EN LIGNE (une seule fois)
+  - Dépose le dossier "cross-college" complet chez ton hébergeur
+    (par exemple Cloudflare Pages : « Créer un projet » › « Importer des fichiers »,
+    puis glisse le dossier).
+  - Garde la même organisation : index.html, manifest.webmanifest et sw.js
+    au même niveau, et le dossier icons/ à côté.
+  - L'adresse doit commencer par https:// (c'est automatique chez Cloudflare Pages).
+
+2. INSTALLER SUR UN TÉLÉPHONE
+  iPhone / iPad : ouvrir l'adresse dans Safari › bouton Partager ›
+                  « Sur l'écran d'accueil » › Ajouter.
+  Android       : ouvrir l'adresse dans Chrome › menu ⋮ ›
+                  « Installer l'application » (ou « Ajouter à l'écran d'accueil »).
+  Ordinateur    : dans Chrome ou Edge, icône « Installer » au bout de la barre d'adresse.
+
+  L'appli s'ouvre ensuite en plein écran avec son icône, et fonctionne
+  sans connexion dès qu'elle a été ouverte une fois avec internet.
+
+  Important : ouvre toujours l'appli depuis son icône. L'appli installée garde
+  ses propres données (élèves, temps), séparées de celles du navigateur.
+
+3. METTRE À JOUR L'APPLI
+  - Remplace index.html en ligne par la nouvelle version.
+  - Les utilisateurs reçoivent la mise à jour à la prochaine ouverture avec
+    internet. Leurs données sont conservées.
+  - Si une mise à jour ne s'affiche pas : fermer complètement l'appli et la rouvrir.
+
+4. UTILISER SANS INSTALLATION SUR UN ORDINATEUR
+  Un double-clic sur index.html suffit (Chrome ou Edge). Dans ce cas, l'appli
+  n'est pas « installée », mais tout fonctionne, y compris sans internet.
+
+COULEURS
+  L'appli démarre en bleu nuit et orange, avec l'icône « Piste ».
+  Les autres couleurs et icônes restent disponibles dans Réglages.
